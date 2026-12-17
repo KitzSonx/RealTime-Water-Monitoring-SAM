@@ -8,6 +8,10 @@
 
 ---
 
+## Usage example
+
+Point an IP camera at the gauge and configure a reference point and calibration for that view. The monitor reads a snapshot, estimates the water level, saves the image, and sends a LINE alert when the risk category changes.
+
 ## ⚠️ คำเตือนด้านความปลอดภัย (Security Warning)
 
 โปรเจคนี้มีการเชื่อมต่อกับ API ภายนอก (LINE, Google Drive)

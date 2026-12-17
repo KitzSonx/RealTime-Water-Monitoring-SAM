@@ -1,8 +1,10 @@
 # 🌊 Real-Time Water Level Monitoring using SAM
 
+**FloodEye** estimates water levels from images captured by an IP camera. It uses the Segment Anything Model (SAM) to segment the target region, converts pixel measurements to water levels using a camera-specific calibration, and sends LINE alerts when the risk category changes.
+
 เป็นระบบเฝ้าระวังระดับน้ำแบบ Real-Time โดยใช้ Computer Vision และ **Segment Anything Model (SAM)** เพื่ออ่านระดับน้ำจากแถบวัดผ่านกล้อง IP Camera, เก็บหลักฐานภาพลง Google Drive, และส่งการแจ้งเตือนอัตโนมัติไปยัง LINE
 
-![](./media/waterlevel.png)
+![Water-level detection result from FloodEye](./media/waterlevel.png)
 
 ---
 
@@ -55,13 +57,13 @@
 
 1.  **Clone Repository:**
     ```bash
-    git clone [https://github.com/KitzSonx/RealTime-Water-Monitoring-SAM.git](https://github.com/KitzSonx/RealTime-Water-Monitoring-SAM.git)
+    git clone https://github.com/KitzSonx/RealTime-Water-Monitoring-SAM.git
     cd RealTime-Water-Monitoring-SAM
     ```
 
 2.  **Install Segment Anything (SAM):**
     ```bash
-    pip install git+[https://github.com/facebookresearch/segment-anything.git](https://github.com/facebookresearch/segment-anything.git)
+    pip install git+https://github.com/facebookresearch/segment-anything.git
     ```
 
 3.  **Install Python Dependencies:**
@@ -73,7 +75,7 @@
     (โค้ดนี้ใช้โมเดล `vit_b` ซึ่งมีขนาดเล็ก)
     ```bash
     mkdir models
-    wget -P models [https://dl.fbaipublicfiles.com/segment_anything/sam_vit_b_01ec64.pth](https://dl.fbaipublicfiles.com/segment_anything/sam_vit_b_01ec64.pth)
+    wget -P models https://dl.fbaipublicfiles.com/segment_anything/sam_vit_b_01ec64.pth
     ```
     *(ไฟล์โมเดลนี้จะถูก `.gitignore` บล็อกไว้ ไม่ถูกอัปโหลดขึ้น Repo)*
 
